@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueDeal — Real Black Friday Deals, Checked Tonight</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">BLACK FRIDAY &middot; CYBER MONDAY 2026 &middot; EVERY PRICE CHECKED TONIGHT</p>
+    <h1>TrueDeal</h1>
+    <p class="tagline">Real deals, checked by hand. No inflated "was" prices, no mystery discounts — every deal below shows its sale price, its usual price, when it was checked, and whether it is actually a deal.</p>
+    <p class="meta" id="metaLine">Loading deals&hellip;</p>
+  </div>
+</header>
+
+<main>
+  <section class="summary" id="summaryBar" aria-label="Deal summary"></section>
+
+  <section class="controls" aria-label="Search and filters">
+    <div class="control-row">
+      <label class="search-label">Search
+        <input id="searchBox" type="search" placeholder="Search a product or brand&hellip;" autocomplete="off">
+      </label>
+      <label>Sort by
+        <select id="sortSelect">
+          <option value="discount">Biggest discount</option>
+          <option value="saving">Biggest saving ($)</option>
+          <option value="price">Lowest sale price</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+    </div>
+    <div class="control-row">
+      <label>Category
+        <select id="categorySelect"><option value="">All categories</option></select>
+      </label>
+      <label>Store
+        <select id="storeSelect"><option value="">All stores</option></select>
+      </label>
+      <label>Discount
+        <select id="discountSelect">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="verdictSelect">
+          <option value="">Any verdict</option>
+          <option value="new-low">New low</option>
+          <option value="strong">Strong price</option>
+          <option value="routine">Routine sale</option>
+          <option value="inflated">Inflated</option>
+        </select>
+      </label>
+      <button id="resetBtn" type="button">Reset</button>
+    </div>
+    <p class="result-count" id="resultCount"></p>
+  </section>
+
+  <section class="grid" id="dealGrid" aria-label="Deals"></section>
+
+  <section class="method">
+    <h2>How every deal was checked</h2>
+    <p>Each deal on this page was found and checked by an AI agent on the night of 28–29 November 2026, reading the price on the store's own page or in a deals source that names the store. The card shows <strong>when</strong> the price was checked and <strong>where</strong> it was read. Prices move during Black Friday week — a deal that was live at check time may sell out or change.</p>
+    <h3>What the verdict means</h3>
+    <ul class="legend">
+      <li><span class="badge badge-new-low">NEW LOW</span> — the lowest price ever seen for this product, on the evidence found (price history or the source's own reporting).</li>
+      <li><span class="badge badge-strong">STRONG</span> — a genuinely good price, at or near the historic low, well below the usual street price.</li>
+      <li><span class="badge badge-routine">ROUTINE</span> — a real discount, but this price comes around in most sales; fine if you need it now, not a reason to rush.</li>
+      <li><span class="badge badge-inflated">INFLATED</span> — the "usual" price is padded or the discount is mostly theatre; the sale price is close to what it normally sells for.</li>
+    </ul>
+    <p class="fineprint">Usual price is the list price (MSRP) unless the card says "street" — the price the product usually sells for. "Saving" is usual price minus sale price. Store links go to the product at that store, or to the store's own search for the exact product where the deals source did not expose a direct product link. TrueDeal is not affiliated with any store named here.</p>
+  </section>
+</main>
+
+<footer>
+  <p>TrueDeal &middot; Black Friday 2026 &middot; All prices checked 28–29 November 2026 (UTC). Prices may change after checking.</p>
+</footer>
+
+<script src="deals.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
